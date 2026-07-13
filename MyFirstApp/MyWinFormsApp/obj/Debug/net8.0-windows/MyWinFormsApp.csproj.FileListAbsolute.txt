@@ -1,0 +1,4 @@
+C:\Users\ngyyang\Desktop\ExcelCombination\myfirstapp\mywinformsapp\obj\Debug\net8.0-windows\MyWinFormsApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ngyyang\Desktop\ExcelCombination\myfirstapp\mywinformsapp\obj\Debug\net8.0-windows\MyWinFormsApp.AssemblyInfoInputs.cache
+C:\Users\ngyyang\Desktop\ExcelCombination\myfirstapp\mywinformsapp\obj\Debug\net8.0-windows\MyWinFormsApp.AssemblyInfo.cs
+C:\Users\ngyyang\Desktop\ExcelCombination\myfirstapp\mywinformsapp\obj\Debug\net8.0-windows\MyWinFormsApp.csproj.CoreCompileInputs.cache

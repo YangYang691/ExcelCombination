@@ -1,0 +1,5 @@
+Invoice Type,Vendor(SAP ID),Invoice No,Invoice Code,Currency,total Std Currency amount,USD amount,Issue Date,Receive Date,Registration Type,VAT Amount,Tax Calc. Method,The Responsibility Department,Remark,Standing Book No
+,2000A07488,702384762,,MYR,10251.62,MYR,18/6/2024,6/9/2024,,,,,,
+,2000A13426,BK2410486,,MYR,4738.5,MYR,14/8/2024,6/9/2024,,,,,,
+,2000A13426,BK2410482,,MYR,4855.5,MYR,14/8/2024,6/9/2024,,,,,,
+,2000A13426,BK2410541,,MYR,7780.5,MYR,15/8/2024,6/9/2024,,,,,,

@@ -1,0 +1,3 @@
+Invoice Type,Vendor(SAP ID),Invoice No,Invoice Code,Currency,total Std Currency amount,USD amount,Issue Date,Receive Date,Registration Type,VAT Amount,Tax Calc. Method,The Responsibility Department,Remark,Standing Book No
+V,2000A08056,CEX24080726,,MYR,664,27/8/2024,13/9/2024,,NORMAL,,BT,ACS,Upload Document,1
+END,,,,,,,,,,,,,,
